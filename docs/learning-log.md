@@ -319,3 +319,103 @@
 ### Tomorrow's Plan
 - Review the week's work, revise the pandas and NumPy concepts, and prepare for the mentor review.
 
+# Week 3 – Learning Log
+
+## Monday – Data Visualization
+
+### What I Learned
+- Learned how to visualize data using Matplotlib and Seaborn.
+- Understood how line charts, bar charts, histograms and scatter plots represent data.
+- Learned how to customize chart titles, labels, legends and figure sizes.
+- Understood why visualizations help identify patterns and trends.
+
+### What I Built
+- Created `01_visualisation.ipynb`.
+- Practiced creating different types of charts.
+- Analyzed business data using visualizations.
+- Saved charts in the figures folder.
+
+### What Blocked Me and How I Got Past It
+- Choosing the correct chart for different types of data was challenging.
+- Practiced different chart types and compared their purposes.
+
+### Questions for My Mentor
+- How do I decide which visualization is best for a particular dataset?
+
+### Tomorrow's Plan
+- Learn descriptive statistics and summarize datasets.
+
+---
+
+## Tuesday – Descriptive Statistics
+
+### What I Learned
+- Learned mean, median and mode.
+- Understood variance and standard deviation.
+- Practiced minimum, maximum and quartiles.
+- Learned how to identify outliers and understand data distribution.
+- Understood why descriptive statistics are useful for understanding datasets.
+
+### What I Built
+- Created `02_descriptive_stats.ipynb`.
+- Calculated descriptive statistics using Python.
+- Analyzed distributions and compared data values.
+- Practiced interpreting statistical summaries.
+
+### What Blocked Me and How I Got Past It
+- Understanding the difference between variance and standard deviation was challenging.
+- Practiced calculating and interpreting both measures.
+
+### Questions for My Mentor
+- How can I decide whether an outlier should be removed or investigated?
+
+### Tomorrow's Plan
+- Study probability and perform an A/B testing analysis.
+
+---
+
+## Wednesday – Probability and A/B Testing
+
+### What I Learned
+- Learned basic probability concepts.
+- Understood sample proportions and standard error.
+- Learned null and alternative hypotheses.
+- Understood confidence intervals and p-values.
+- Practiced interpreting statistical significance.
+- Learned how a chi-square test can compare categorical outcomes.
+
+### What I Built
+- Created `03_probability.ipynb`.
+- Created `04_ab_test.ipynb`.
+- Analyzed login completion data for groups A and B.
+- Calculated completion rates and compared the results.
+- Calculated a 95% confidence interval.
+- Performed a z-test and chi-square test.
+- Interpreted the results and documented the recommendation.
+
+### What Blocked Me and How I Got Past It
+- Understanding p-values and confidence intervals was challenging.
+- Practiced interpreting the calculated values in the context of the A/B experiment.
+
+### Questions for My Mentor
+- How can I make sure that an A/B test has enough users to produce reliable results?
+
+### Tomorrow's Plan
+- Practice linear algebra and implement gradient descent.
+
+---
+
+## Thursday – Linear Algebra and Gradient Descent
+
+### What I Learned
+- Learned dot product and vector norm.
+- Understood cosine similarity.
+- Practiced matrix multiplication and matrix shape compatibility.
+- Learned derivatives and numerical gradients.
+- Understood gradient descent and the effect of learning rates.
+- Explored how different values of h affect numerical gradient accuracy.
+
+### What I Built
+- Created `week03/linalg_tools.py` with six functions.
+- Implemented dot product, norm, cosine similarity and matrix multiplication using Python loops.
+- Implemented numerical gradient using central finite differences
