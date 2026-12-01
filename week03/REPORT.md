@@ -41,9 +41,21 @@ This report analyses 3,000 synthetic login events recorded during October 2026. 
 
 The dataset is synthetic and may not reflect real user behaviour. Some account-age values are missing, and extreme values may need further investigation. Random assignment for the CAPTCHA experiment could not be independently verified.
 
-## Insight Coverage
+## Ten Key Insights
 
-The notebook contains 10 documented insights covering data quality, distributions, relationships, A/B testing, security, and login activity.
+| # | Insight | Evidence (number and sample size) | Chart | So what? |
+|---|---|---|---|---|
+| 1 | Account age has missing values. | 30 of 3,000 records (1%) have missing account age. | `account_age_distribution.png` | Missing values should be handled before account-age analysis. |
+| 2 | Session durations are strongly right-skewed. | Median: 67.8 sec; mean: 114.99 sec; n = 3,000. | `session_duration_distribution.png` | The median better represents a typical session than the mean. |
+| 3 | Data transfer is highly right-skewed. | Median: 8,047.5 bytes; mean: 111,058.15 bytes; n = 3,000. | `bytes_sent_distribution.png` | A few very large values raise the average substantially. |
+| 4 | Failed login attempts are usually low. | Median: 0; mean: 0.722 attempts; n = 3,000. | `failed_attempts_distribution.png` | Most events have few failed attempts, but higher values need attention. |
+| 5 | Desktop is the most common device. | 1,553 of 3,000 events (51.8%). | `login_events_by_device.png` | Desktop activity should be included in routine monitoring. |
+| 6 | Pakistan has the highest event count. | 1,151 of 3,000 events (38.4%). | `login_events_by_country.png` | Country-level activity can help prioritise monitoring. |
+| 7 | Login activity peaks at 2 PM. | 235 events at 14:00; 3,000 events overall. | `login_activity_by_hour.png` | Monitoring resources can account for busier hours. |
+| 8 | Failed attempts are positively associated with flagged events. | Pearson correlation r = 0.407; n = 3,000. | `pearson_correlation_heatmap.png` | Failed attempts may be a useful signal for further security checks. |
+| 9 | Flagged rates increase with failed attempts. | 0 attempts: 2.78% (46/1,656); 1: 7.79% (75/963); 2: 14.23% (39/274). | `failed_attempts_vs_flagged.png` | Repeated failed attempts deserve closer review. |
+| 10 | CAPTCHA variant B has a higher completion rate. | A: 82.21% (1,248/1,518); B: 86.71% (1,285/1,482); difference: 4.49 percentage points. | `captcha_ab_test_comparison.png` | B performed better in this dataset, but random assignment needs verification. |
+
+**Insight category coverage:** Data quality (1), distributions (3), relationships and group comparisons (3), A/B testing (1), security and login activity (2).
 
 **Overall Conclusion:** Variant B achieved a higher login completion rate. The dataset also revealed useful login and security patterns, but real-world validation is needed before making final operational decisions.
-
