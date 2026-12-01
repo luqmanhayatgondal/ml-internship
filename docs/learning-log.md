@@ -418,4 +418,104 @@
 ### What I Built
 - Created `week03/linalg_tools.py` with six functions.
 - Implemented dot product, norm, cosine similarity and matrix multiplication using Python loops.
-- Implemented numerical gradient using central finite differences
+- Implemented numerical gradient using central finite differences.
+- Created and tested six linear algebra and gradient descent functions.
+- Ran the test suite successfully: all 10 tests passed.
+- Compared gradient descent behaviour using different learning rates.
+- Created a contour plot to understand the gradient descent path.
+
+### What Blocked Me and How I Got Past It
+- Understanding numerical gradients and choosing a suitable learning rate required practice.
+- Tested different values of h and learning rates and checked the results.
+
+### Questions for My Mentor
+- How should I choose a suitable learning rate for a real machine learning problem?
+
+### Tomorrow's Plan
+- Complete exploratory data analysis and prepare the final report.
+
+---
+
+## Friday – Exploratory Data Analysis (EDA)
+
+### What I Learned
+- Learned how to explore login-event data using pandas.
+- Practiced identifying missing values, duplicates and unusual numerical values.
+- Learned how distributions, correlations and group comparisons reveal patterns.
+- Understood how to interpret an A/B test using completion rates, confidence intervals and p-values.
+- Learned to communicate findings through charts and a non-technical report.
+
+### What I Built
+- Created `05_eda_login_events.ipynb`.
+- Analyzed 3,000 synthetic login events.
+- Checked data quality, missing values, duplicates and numerical distributions.
+- Compared login activity by country, device and hour.
+- Analyzed failed login attempts and flagged events.
+- Compared CAPTCHA variants A and B.
+- Created 11 charts in `week03/figures/`.
+- Created `week03/REPORT.md` with findings, recommendations and limitations.
+- Documented 10 key insights with evidence, chart names and practical implications.
+
+### What Blocked Me and How I Got Past It
+- Interpreting skewed distributions and explaining statistical results in simple language was challenging.
+- Compared mean and median, reviewed the charts and connected numerical results to practical findings.
+
+### Questions for My Mentor
+- How can I validate patterns found in synthetic login data before applying them to real security systems?
+
+### Tomorrow's Plan
+- Review Week 3 concepts and prepare for the mentor review.
+
+---
+
+# Week 3 – What I Can Explain and What I Need to Improve
+
+## Monday – Data Visualization
+
+### Three Things I Can Explain Without Notes
+1. I can explain the difference between a bar chart, histogram, line chart and scatter plot.
+2. I can explain why chart titles, axis labels and units are important.
+3. I can explain why a bar chart should normally start its value axis at zero.
+
+### One Thing I Cannot Explain Yet
+- I still need more practice choosing the best visualization when a dataset contains several different types of variables.
+
+## Tuesday – Descriptive Statistics
+
+### Three Things I Can Explain Without Notes
+1. I can explain the difference between mean and median.
+2. I can explain how standard deviation describes the spread of data.
+3. I can explain how histograms and quartiles help identify skewness and potential outliers.
+
+### One Thing I Cannot Explain Yet
+- I need more practice explaining when Pearson correlation is more appropriate than Spearman correlation.
+
+## Wednesday – Probability and A/B Testing
+
+### Three Things I Can Explain Without Notes
+1. I can explain the null hypothesis and alternative hypothesis.
+2. I can explain what a p-value tells us about an experiment.
+3. I can explain what a confidence interval tells us about an estimated difference.
+
+### One Thing I Cannot Explain Yet
+- I need more practice explaining the base-rate problem in Bayes' theorem using a real-world example.
+
+## Thursday – Linear Algebra and Gradient Descent
+
+### Three Things I Can Explain Without Notes
+1. I can explain the dot product and vector norm.
+2. I can explain why matrix dimensions must be compatible for matrix multiplication.
+3. I can explain how gradient descent uses a gradient and learning rate to update parameters.
+
+### One Thing I Cannot Explain Yet
+- I need more practice explaining why a learning rate that is too large can cause gradient descent to diverge.
+
+## Friday – Exploratory Data Analysis
+
+### Three Things I Can Explain Without Notes
+1. I can explain why median can represent a typical value better than mean in a highly skewed distribution.
+2. I can explain how failed login attempts are associated with flagged events in the dataset.
+3. I can explain the difference between an observed A/B completion-rate difference and proof of a causal effect.
+
+### One Thing I Cannot Explain Yet
+- I need more practice explaining how to validate an A/B experiment's random assignment and assumptions before recommending a production rollout.
