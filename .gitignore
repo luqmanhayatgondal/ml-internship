@@ -221,5 +221,5 @@ __marimo__/
 
 # Internship-specific exclusions
 *.log.bak
-data/raw/
+week02/data/raw/
 .venv*/
