@@ -1,4 +1,3 @@
-
 from collections.abc import Callable
 
 
@@ -26,7 +25,7 @@ def norm(a: list[float]) -> float:
     for value in a:
         total += value * value
 
-    return total ** 0.5
+    return total**0.5
 
 
 def cosine_similarity(a: list[float], b: list[float]) -> float:
@@ -42,10 +41,7 @@ def cosine_similarity(a: list[float], b: list[float]) -> float:
     return dot(a, b) / (magnitude_a * magnitude_b)
 
 
-def matmul(
-    A: list[list[float]],
-    B: list[list[float]]
-) -> list[list[float]]:
+def matmul(A: list[list[float]], B: list[list[float]]) -> list[list[float]]:
     """Multiply two matrices using nested loops.
     This performs matrix multiplication without using NumPy.
     """
@@ -80,9 +76,7 @@ def matmul(
 
 
 def numerical_gradient(
-    f: Callable[[list[float]], float],
-    x: list[float],
-    h: float = 1e-5
+    f: Callable[[list[float]], float], x: list[float], h: float = 1e-5
 ) -> list[float]:
     """Estimate a function's gradient using finite differences.
     This approximates partial derivatives numerically.
@@ -106,10 +100,7 @@ def numerical_gradient(
 
 
 def gradient_descent(
-    grad: Callable[[list[float]], list[float]],
-    x0: list[float],
-    lr: float,
-    steps: int
+    grad: Callable[[list[float]], list[float]], x0: list[float], lr: float, steps: int
 ) -> list[list[float]]:
     """Move a starting position against the gradient repeatedly.
     This helps find a function's minimum value.
