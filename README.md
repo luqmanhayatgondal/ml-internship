@@ -305,3 +305,63 @@ The cleaned dataset's columns, meanings, data types, allowed values and cleaning
 ### Week 2 Learning Log
 
 Daily learning progress, completed tasks and difficulties are recorded in `docs/learning-log.md`.
+
+
+
+
+
+
+
+## Week 5 — Phishing URL Classification
+
+### Project Overview
+
+Developed machine learning models to classify URLs as legitimate (0) or phishing (1) using numerical URL features.
+
+### Dataset
+
+- Original records: 4,200
+- Unique URLs after duplicate removal: 2,968
+- Legitimate URLs: 2,573
+- Phishing URLs: 395
+- Extracted nine numerical features from URLs.
+
+### Week 5 Notebooks
+
+- Monday: `week05/notebooks/01_phishing_url_classification.ipynb`
+- Tuesday: `week05/notebooks/02_compare_classifiers.ipynb`
+- Wednesday: `week05/notebooks/03_metrics_threshold.ipynb`
+- Thursday: `week05/notebooks/04_cross_validation.ipynb`
+
+### Model Evaluation
+
+Four models were compared using 5-Fold Stratified Cross-Validation.
+
+| Model | Mean F1-score | F1 Standard Deviation |
+|---|---:|---:|
+| Logistic Regression | 0.7624 | 0.0623 |
+| KNN (k=3) | 0.8968 | 0.0143 |
+| Decision Tree | 0.9200 | 0.0321 |
+| Random Forest | 0.9281 | 0.0203 |
+
+Random Forest achieved the highest mean F1-score.
+
+### Threshold Selection
+
+A threshold of 0.30 was selected in the KNN (k=3) validation experiment for a security-first approach.
+
+- False Positives: 12
+- False Negatives: 3
+- Precision: 0.8333
+- Recall: 0.9524
+- F1-score: 0.8889
+
+### Data Leakage Prevention
+
+The original evaluation script was corrected by removing duplicate URLs before splitting, using stratified splitting, and placing StandardScaler inside a machine learning Pipeline.
+
+### Final Report
+
+The complete Week 5 report is available at `week05/docs/Friday_Final_Report.md`.
+
+The project demonstrated model comparison, classification metrics, threshold selection, cross-validation, and data leakage prevention.
